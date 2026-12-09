@@ -1,35 +1,38 @@
 ---
 title: "Arbeidskrav 3 – Pendling i Bokna-regionen"
 subtitle: "Databehandling og analyse av pendlingsmønstre 2002–2025"
-author: "Gruppemedlemmer"
+author: 
+  - name: Malin Aarhus
+    affiliation: HVL
+  - name: Ema Mitrovic
+    affiliation: HVL
+  - name: Marion Faye Eriksen
+    affiliation: HVL
 date: last-modified
 date-format: "dddd D MMM, YYYY"
 
 lang: nb
 papersize: a4
-
+toc: true
+number-sections: true
 format:
   html:
-    toc: true
     toc-depth: 3
     code-fold: false
     code-tools: true
-    number-sections: true
-  
-  typst:
-    toc: true
-    number-sections: true
+  typst: default
 
 execute:
   warning: false
   message: false
 
-abstract: (kort sammendrag)
+abstract: Pendling er en viktig del av hvordan arbeidsmarkedet fungerer, og sier mye om hvor folk bor i forhold til der de jobber. I denne oppgaven undersøker vi pendling i kommunene rundt Boknafjorden fra 2002 til 2025.
 ---
 
 # Pakkene vi har brukt
 
 ```{r}
+#| message: false
 library(tidyverse)
 library(PxWebApiData)
 library(flextable)
@@ -85,7 +88,7 @@ pend_02_25_ssb_boBF <- ApiData12(
 ```
 
 ```{r}
-View(pend_02_25_ssb_boBF)
+#View(pend_02_25_ssb_boBF)
 
 names(pend_02_25_ssb_boBF)
 
@@ -108,7 +111,7 @@ pend_02_25_ssb_arbBF <- ApiData12(
 ```
 
 ```{r}
-View(pend_02_25_ssb_arbBF)
+#View(pend_02_25_ssb_arbBF)
 
 names(pend_02_25_ssb_arbBF)
 

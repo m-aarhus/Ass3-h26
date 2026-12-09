@@ -1,0 +1,11 @@
+---
+title: "ag_comments"
+format: html
+editor: visual
+---
+
+- Ikke så lurt å ha `View()`funksjoner i endelig dokument. Jeg har kommentert dem ut.
+- Fin rapport. Dere kommer frem til samme tall som meg. Bra gjort!
+- Dere forklarer fint hva dere ønsker å gjøre i de ulike stegene. Stort sett fin og klar kode.
+- Dere kunne kanskje ha kommentert litt mer hva dere fant ut om pendlemønster og forklart litt mer inngående hvordan dere har brukt KI for å løse oppgaven.
+- Endret litt på YAML header for å vise mulighetene som finnes.
